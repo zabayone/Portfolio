@@ -192,3 +192,67 @@ body::before, body.light-mode::before, body::after { display: none; }
     font-size: 0.875rem;
     line-height: 1.55;
 }
+
+.featured-projects { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+.featured-projects .featured-project:first-child { grid-column: 1 / -1; }
+.featured-project--snap, .featured-project--composition {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 36px;
+    grid-template-areas: "image image" "copy link";
+    gap: 12px;
+    align-items: end;
+    padding: 14px;
+}
+.featured-project--snap { background: var(--amber); }
+.featured-project--composition { background: var(--coral); }
+.featured-projects .featured-project__copy { min-width: 0; }
+.featured-project--snap .featured-project__copy,
+.featured-project--composition .featured-project__copy { grid-area: copy; align-self: start; }
+.featured-project--snap .featured-project__image,
+.featured-project--composition .featured-project__image {
+    display: block;
+    grid-area: image;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+}
+.featured-project--snap .featured-project__arrow,
+.featured-project--composition .featured-project__arrow { grid-area: link; width: 36px; height: 36px; }
+.featured-project--snap strong,
+.featured-project--composition strong { font-size: clamp(1.38rem, 3vw, 2rem); letter-spacing: -.05em; }
+.featured-project--snap .eyebrow,
+.featured-project--composition .eyebrow { color: var(--ink); }
+.focus h3 { margin-bottom: 12px; }
+.focus-list { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; padding: 0; list-style: none; }
+.focus-list li {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    border: 1px solid var(--jet);
+    border-radius: 10px;
+    padding: 7px 9px;
+    color: var(--white2);
+    font-size: .88rem;
+    font-weight: 600;
+}
+.focus-icon {
+    display: grid;
+    flex: 0 0 28px;
+    width: 28px;
+    height: 28px;
+    place-items: center;
+    border-radius: 7px;
+    color: var(--ink);
+    background: var(--mint);
+    font-size: 15px;
+}
+.focus-list li:nth-child(2) .focus-icon { background: var(--violet); }
+.focus-list li:nth-child(3) .focus-icon { background: var(--coral); }
+.focus-list li:nth-child(4) .focus-icon { background: var(--amber); }
+
+@media (min-width: 850px) {
+    .focus-list { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+@media (max-width: 520px) {
+    .featured-projects { grid-template-columns: 1fr; }
+}
