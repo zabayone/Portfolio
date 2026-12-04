@@ -165,3 +165,30 @@ body::before, body.light-mode::before, body::after { display: none; }
     .signal-art > div { border-radius: 8px; }
     .featured-project__image { display: none; }
 }
+
+.project-img--figure { background: #f8f4eb; }
+.project-img--figure img { object-fit: contain; padding: 8px; }
+
+.project-figure {
+    margin: 22px 0 26px;
+}
+
+.project-figure img {
+    display: block;
+    width: 100%;
+    max-height: 430px;
+    margin: 0;
+    object-fit: contain;
+    border: 1px solid var(--jet);
+    border-radius: 12px;
+    background: #f8f4eb;
+}
+
+.project-figure--square img { width: min(100%, 430px); }
+
+.project-figure figcaption {
+    margin-top: 8px;
+    color: var(--light-gray70);
+    font-size: 0.875rem;
+    line-height: 1.55;
+}
