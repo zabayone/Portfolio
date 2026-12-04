@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Nicola Nespoli — Acoustic Engineer &amp; Creative Technologist</title>
     <meta name="description" content="Nicola Nespoli works across acoustic engineering, interactive audio, digital signal processing and creative technology. Explore selected projects and experience.">
-    <meta name="theme-color" content="#101b21">
+    <meta name="theme-color" content="#f8f4eb">
     <link rel="canonical" href="https://nicolanespoli.me/">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://nicolanespoli.me/">
@@ -15,12 +15,10 @@
     <meta property="og:image" content="https://nicolanespoli.me/Media/Memoji.png">
     <meta property="og:image:alt" content="Illustrated portrait of Nicola Nespoli">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="identity.css">
     <link rel="icon" href="Media/Memoji.png" type="image/png">
 </head>
 <body>
-    <div class="bg-blob bg-blob--1" aria-hidden="true"></div>
-    <div class="bg-blob bg-blob--2" aria-hidden="true"></div>
-    <div class="bg-blob bg-blob--3" aria-hidden="true"></div>
     <main>
         <aside class="sidebar " data-sidebar>
             <div class="sidebar-info">
@@ -104,18 +102,35 @@
                 </ul>
             </nav>
             <article class="about active" data-page="about">
-                <header>
-                    <p class="eyebrow">Sound × technology × experience</p>
-                    <h2 class="h2 article-title">Making sound tangible.</h2>
+                <header class="home-hero">
+                    <div class="hero-copy">
+                        <p class="eyebrow">Sound design · Audio engineering</p>
+                        <h2 class="h2 article-title">Making sound<br> tangible.</h2>
+                        <p>I’m Nicola Nespoli. I design sounds, build interactive audio tools, and use engineering to understand how they work.</p>
+                        <div class="hero-actions">
+                            <button class="primary-action" type="button" data-go-to="portfolio">Explore projects <span aria-hidden="true">↗</span></button>
+                            <a class="secondary-action" href="mailto:nespolinicola5@gmail.com">Get in touch <span aria-hidden="true">→</span></a>
+                        </div>
+                    </div>
+                    <div class="signal-art" aria-hidden="true">
+                        <div class="signal-art__rings"></div>
+                        <div class="signal-art__wave"></div>
+                        <div class="signal-art__steps"></div>
+                        <div class="signal-art__orbit"></div>
+                    </div>
                 </header>
-                <section class="about-text">
-                    <p class="lead">I’m Nicola Nespoli, a Music and Acoustic Engineering MSc student at Politecnico di Milano and a sound design intern at The LEGO Group.</p>
-                    <p>I build experiences where acoustics, audio software and creative thinking meet. My work spans interactive sound prototypes, signal processing, music analysis and spatial research.</p>
+                <section class="featured-work" aria-labelledby="featured-work-heading">
+                    <h3 class="h3" id="featured-work-heading">Featured work</h3>
+                    <a class="featured-project" href="#project-toy">
+                        <div class="featured-project__copy">
+                            <span class="eyebrow">Interactive sound design</span>
+                            <strong>TØY</strong>
+                            <span>Shape a sound by mixing voices, adding movement, and playing it as you go.</span>
+                        </div>
+                        <img class="featured-project__image" src="Media/toy.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async">
+                        <span class="featured-project__arrow" aria-hidden="true">↗</span>
+                    </a>
                 </section>
-                <div class="hero-actions">
-                    <button class="primary-action" type="button" data-go-to="portfolio">Explore projects <span aria-hidden="true">↗</span></button>
-                    <a class="secondary-action" href="mailto:nespolinicola5@gmail.com">Get in touch <span aria-hidden="true">→</span></a>
-                </div>
                 <section class="service">
                     <h3 class="h3 service-title">What I work on</h3>
                     <ul class="service-list">
@@ -279,6 +294,22 @@
             
                     <ul class="project-list">
                     
+                        <li class="project-item active project-item--toy" data-filter-item data-category="Creative Programming,Digital Signal Processing,Sound Design">
+                            <div class="project-card">
+                                <button class="project-image-btn" data-open-project="toy" type="button" aria-label="Read the TØY case study">
+                                    <figure class="project-img project-img--toy">
+                                        <img src="Media/toy.webp" alt="The TØY interface, with five sound controls and a playable keyboard" width="1600" height="1000" loading="lazy" decoding="async">
+                                    </figure>
+                                </button>
+                                <div class="project-header">
+                                    <h3 class="project-title">TØY</h3>
+                                    <button class="project-link-btn" data-open-project="toy" type="button" aria-label="Read the TØY case study"><span aria-hidden="true">↗</span></button>
+                                </div>
+                                <p class="project-category">Interactive sound design · Hackathon prototype</p>
+                                <p class="project-summary">A software instrument that lets you shape electronic sounds by ear through visual, hands-on controls.</p>
+                            </div>
+                        </li>
+
                         <li class="project-item active" data-filter-item data-category="3D Reconstruction">
                             <div class="project-card">
                                 <button class="project-image-btn" data-open-project="objsplat" type="button" aria-label="Read about ObjSplat">
@@ -318,28 +349,6 @@
                             </div>
                         </li>
                     
-                        <li class="project-item active" data-filter-item data-category="Creative Programming,Digital Signal Processing">
-                            <div class="project-card">
-                                <button class="project-image-btn" data-open-project="tiles" type="button" aria-label="Read about T.I.L.E.S.">
-                                    <figure class="project-img">
-                                        <div class="project-item-icon-box"><ion-icon name="eye-outline"></ion-icon></div>
-                                        <picture>
-                                            <source type="image/webp" srcset="Media/tiles_dark.webp">
-                                            <img src="Media/tiles_dark.png"
-                                                alt="T.I.L.E.S." loading="lazy" decoding="async" width="600" height="335">
-                                        </picture>
-                                    </figure>
-                                </button>
-                                <div class="project-header">
-                                    <h3 class="project-title">T.I.L.E.S.</h3>
-                                    <a class="project-link-btn" href="https://github.com/zabayone/International-Love" aria-label="View T.I.L.E.S. source code" target="_blank"
-                                        rel="noopener noreferrer"><ion-icon name="link-outline"></ion-icon></a>
-                                </div>
-                                <p class="project-category">Creative Programming</p>
-                                <p class="project-category">Digital Signal Processing</p>
-                                <p class="project-summary">A tangible interface for building layered electronic sounds.</p>
-                            </div>
-                        </li>
                     
                         <li class="project-item active" data-filter-item data-category="Music Information Retrieval">
                             <div class="project-card">
@@ -543,43 +552,19 @@
                 </div>
             </template>
             
-            <template id="project-tiles">
+            <template id="project-toy">
                 <div class="project-article">
-                    <picture>
-                        <source type="image/webp" srcset="Media/tiles_dark.webp">
-                        <img src="Media/tiles_dark.png" alt="T.I.L.E.S. cover" decoding="async">
-                    </picture>
-                    <span class="project-article-tag">Creative Programming</span>
-                    <span class="project-article-tag">Digital Signal Processing</span>
-                    <h2>T.I.L.E.S.</h2>
-                    <p>
-                        T.I.L.E.S. stands for Tangible Interface for Layered Electronic Sounds. It is a project that explores the design and implementation of a physical interface for controlling electronic music layers, with a focus on the relationship between gesture, sound, and performance.
-                    </p>
-            
-                    <h3>Presentation</h3>
-                    <p>
-                        The project places the relationship between gesture, object, and sonic result at its center. The tangible interface
-                        makes the construction of electronic sounds more immediate and opens up a performative, collaborative, and
-                        intuitive approach. The interface aims to make synthesis approachable for people with different musical and technical backgrounds.
-                    </p>
-
-                    <h3>Technologies used</h3>
-                    <ul class="project-article-list">
-                        <li>Hardware: Arduino, potentiometers, custom-made magnetic tiles, custom-built interface.</li>
-                        <li>Software: JUCE, SuperCollider, Processing</li>
-                    </ul>
-
-                    <h3>What I worked on</h3>
-                    <ul class="project-article-list">
-                        <li>Project design and ideation.</li>
-                        <li>Processing interface design.</li>
-                        <li>JUCE filters for the synthesis pipeline</li>
-                    </ul>
-            
-                    <h3>Find out more</h3>
-                    <p>
-                        The GitHub repository can be found at <a href="https://github.com/zabayone/international-love" class="link" target="_blank" rel="noopener noreferrer">https://github.com/zabayone/international-love</a> and includes the source code for the software components, as well as documentation of the hardware design and implementation.
-                    </p>
+                    <img src="Media/toy.webp" alt="The TØY interface. Singers, Dance, Character, Flavour and Spice sit above a full-width keyboard." width="1600" height="1000" decoding="async">
+                    <span class="project-article-tag">Interactive sound design</span>
+                    <span class="project-article-tag">The LEGO Group internship hackathon · 2026</span>
+                    <h2>TØY</h2>
+                    <p>TØY is a software instrument for people who are curious about electronic sound. I developed it independently during a hackathon while interning on the sound design team at The LEGO Group. I designed the interface and sounds and implemented the C++ prototype.</p>
+                    <h3>How do you make a synth inviting?</h3>
+                    <p>The prototype gives players five ways to shape sound. Singers mixes voices, Dance adds movement, Character changes how a note behaves, Flavour reshapes its tone, and Spice adds effects.</p>
+                    <h3>Make the change audible</h3>
+                    <p>Dragging a control updates the sound in real time. The on-screen keys, computer keyboard, and MIDI input give players different ways to perform. A “Play for me” mode lets them hear the sound evolve while they explore the controls.</p>
+                    <h3>The result</h3>
+                    <p>People who tried the prototype enjoyed tweaking the interface. The demo reinforced the value of letting people hear the effect of a gesture while they make it.</p>
                 </div>
             </template>
             

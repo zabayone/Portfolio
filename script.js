@@ -97,7 +97,7 @@ function applyTheme(theme) {
     updateProjectImages();
 }
 
-applyTheme(localStorage.getItem('theme') || 'dark');
+applyTheme(localStorage.getItem('theme') || 'light');
 themeToggle.addEventListener('click', () => {
     const theme = document.body.classList.contains('light-mode') ? 'dark' : 'light';
     localStorage.setItem('theme', theme);
@@ -166,7 +166,8 @@ function showLocation() {
     closeProject(false);
     if (name.startsWith('project-')) {
         showPage('portfolio', false);
-        openProject(name.slice('project-'.length), null, false);
+        const projectName = name === 'project-tiles' ? 'toy' : name.slice('project-'.length);
+        openProject(projectName, null, false);
     } else {
         showPage(name, false);
     }
