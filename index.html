@@ -127,7 +127,7 @@
                             <strong>TØY</strong>
                             <span>Shape a sound by mixing voices, adding movement, and playing it as you go.</span>
                         </div>
-                        <img class="featured-project__image" src="Media/toy.webp" alt="" width="1600" height="1000" loading="lazy" decoding="async">
+                        <img class="featured-project__image" src="Media/toy.webp" alt="" width="3840" height="2400" loading="lazy" decoding="async">
                         <span class="featured-project__arrow" aria-hidden="true">↗</span>
                     </a>
                 </section>
@@ -298,7 +298,7 @@
                             <div class="project-card">
                                 <button class="project-image-btn" data-open-project="toy" type="button" aria-label="Read the TØY case study">
                                     <figure class="project-img project-img--toy">
-                                        <img src="Media/toy.webp" alt="The TØY interface, with five sound controls and a playable keyboard" width="1600" height="1000" loading="lazy" decoding="async">
+                                        <img src="Media/toy.webp" alt="The TØY interface, with five sound controls and a playable keyboard" width="3840" height="2400" loading="lazy" decoding="async">
                                     </figure>
                                 </button>
                                 <div class="project-header">
@@ -307,6 +307,22 @@
                                 </div>
                                 <p class="project-category">Interactive sound design · Hackathon prototype</p>
                                 <p class="project-summary">A software instrument that lets you shape electronic sounds by ear through visual, hands-on controls.</p>
+                            </div>
+                        </li>
+
+                        <li class="project-item active" data-filter-item data-category="Creative Programming,Digital Signal Processing,Sound Design">
+                            <div class="project-card">
+                                <button class="project-image-btn" data-open-project="snap" type="button" aria-label="Read the Snap case study">
+                                    <figure class="project-img">
+                                        <img src="Media/projects/snap-assembly.webp" alt="CAD rendering of Snap, a white desktop synthesizer with orange knobs and rings, a central display, and sockets for magnetic tiles" width="1600" height="1000" loading="lazy" decoding="async">
+                                    </figure>
+                                </button>
+                                <div class="project-header">
+                                    <h3 class="project-title">Snap</h3>
+                                    <button class="project-link-btn" data-open-project="snap" type="button" aria-label="Read the Snap case study"><span aria-hidden="true">↗</span></button>
+                                </div>
+                                <p class="project-category">Tangible audio interaction · Hardware prototype</p>
+                                <p class="project-summary">A desktop synthesizer that turns magnetic tiles into swappable oscillators, filters, and effects.</p>
                             </div>
                         </li>
 
@@ -537,7 +553,10 @@
             
             <template id="project-toy">
                 <div class="project-article">
-                    <img src="Media/toy.webp" alt="The TØY interface. Singers, Dance, Character, Flavour and Spice sit above a full-width keyboard." width="1600" height="1000" decoding="async">
+                    <figure class="project-figure">
+                        <img src="Media/toy.webp" alt="The TØY interface. Singers, Dance, Character, Flavour and Spice sit above a full-width keyboard." width="3840" height="2400" decoding="async">
+                        <figcaption><a class="link" href="Media/toy.webp" target="_blank" rel="noopener noreferrer">Open the full-resolution interface ↗</a></figcaption>
+                    </figure>
                     <span class="project-article-tag">Interactive sound design</span>
                     <span class="project-article-tag">The LEGO Group internship hackathon · 2026</span>
                     <h2>TØY</h2>
@@ -551,6 +570,24 @@
                 </div>
             </template>
             
+            <template id="project-snap">
+                <div class="project-article">
+                    <span class="project-article-tag">Physical instrument prototype</span>
+                    <h2>Snap</h2>
+                    <p>Snap is a desktop synthesizer concept for building a sound with magnetic tiles. The patch can be rearranged by swapping oscillator, filter, and effect tiles, while the knobs offer continuous control over the sound.</p>
+                    <figure class="project-figure">
+                        <img src="Media/projects/snap-assembly.webp" alt="Three-quarter CAD render of the Snap enclosure with a white shell, orange controls, magnetic tile seats, and a central display" width="1600" height="1000" loading="lazy" decoding="async">
+                        <figcaption>Assembly render from the project CAD. Visual design and CAD by Giacomo Meazzi.</figcaption>
+                    </figure>
+                    <h3>Who made what</h3>
+                    <p>Giacomo Meazzi designed the instrument’s appearance and CAD. I developed the code, designed the electronics, and defined how physical actions control the sound.</p>
+                    <h3>From contact to sound</h3>
+                    <p>Each tile uses a resistor value as an ID. The panel electronics read that value, the firmware maps it to a synth function, and the audio engine applies the change to the patch. Knobs handle the continuous adjustments between tile swaps.</p>
+                    <h3>What the prototype explored</h3>
+                    <p>The prototype brought the enclosure, controls, sensing electronics, and synth engine into one design. The tile interface made contact reliability part of the musical interaction: a swap needs to give the same response each time.</p>
+                </div>
+            </template>
+
             <template id="project-stmae">
                 <div class="project-article">
                     <span class="project-article-tag">Music Information Retrieval</span>
